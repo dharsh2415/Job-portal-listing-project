@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+/* Custom Color Palette */
+:root {
+  --color-navy: #2c3e50;
+  --color-navy-dark: #1a252f;
+  --color-navy-light: #34495e;
+  --color-sage: #889b76;
+  --color-sage-dark: #6b7d5c;
+  --color-sage-light: #b5cea8;
+  --color-sand: #dfbb9f;
+  --color-sand-light: #f5e6db;
+  --color-slate: #566c78;
+  --color-text-dark: #1a252f;
+  --color-text-gray: #5a6c7d;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8faf7;
+}
+
+/* Base Styles */
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-dark);
+}
+
+/* Custom Utility Classes */
+.bg-navy {
+  background-color: var(--color-navy);
+}
+
+.bg-navy-dark {
+  background-color: var(--color-navy-dark);
+}
+
+.bg-sage {
+  background-color: var(--color-sage);
+}
+
+.bg-sage-light {
+  background-color: var(--color-sage-light);
+}
+
+.bg-sand {
+  background-color: var(--color-sand);
+}
+
+.bg-sand-light {
+  background-color: var(--color-sand-light);
+}
+
+.text-navy {
+  color: var(--color-navy);
+}
+
+.text-sage {
+  color: var(--color-sage);
+}
+
+.text-sand {
+  color: var(--color-sand);
+}
+
+.border-navy {
+  border-color: var(--color-navy);
+}
+
+.border-sage {
+  border-color: var(--color-sage);
+}
+
+/* Button Styles */
+.btn-primary {
+  background-color: var(--color-navy);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-navy-dark);
+}
+
+.btn-secondary {
+  background-color: var(--color-sage);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-sage-dark);
+}
+
+/* Gradient backgrounds */
+.gradient-navy {
+  background: linear-gradient(135deg, var(--color-navy), var(--color-navy-light));
+}
+
+.gradient-sage {
+  background: linear-gradient(135deg, var(--color-sage), var(--color-sage-light));
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-slate);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-navy);
+}

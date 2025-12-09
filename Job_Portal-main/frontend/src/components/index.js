@@ -1,0 +1,21 @@
+// Export all components from a single file for easier imports
+export { default as Navbar } from './Navbar';
+export { default as Footer } from './Footer';
+export { default as LoadingSpinner } from './LoadingSpinner';
+export { default as ErrorMessage } from './ErrorMessage';
+export { default as SuccessMessage } from './SuccessMessage';
+export { default as EmptyState } from './EmptyState';
+export { default as Card } from './Card';
+export { default as Button } from './Button';
+export { default as Modal } from './Modal';
+export { default as SearchBar } from './SearchBar';
+export { default as Badge } from './Badge';
+export { default as Input } from './Input';
+export { default as ProtectedRoute } from './ProtectedRoute';
+export { default as ProfileRouter } from './ProfileRouter';
+export { default as Dashboard } from './Dashboard';
+export { default as Login } from './Login';
+export { default as Register } from './Register';
+export { default as JobSeekerProfile } from './JobSeekerProfile';
+export { default as EmployerProfile } from './EmployerProfile';
+export { default as Chatbot } from './Chatbot';
